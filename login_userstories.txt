@@ -1,0 +1,145 @@
+Test Case 1: Login with Valid User ID and Password
+
+Test Case ID: TC_LOGIN_001
+
+Test Case Name: Login with valid user ID and password
+
+Precondition:
+
+User is registered in the system
+
+User is on the Login page
+
+Test Data:
+
+User ID: Valid registered user ID
+
+Password: Valid password
+
+Steps:
+
+Enter valid User ID
+
+Enter valid Password
+
+Click on Login button
+
+Expected Result:
+
+User is successfully logged in
+
+User is redirected to the Dashboard/Home page
+
+Test Case 2: Login Using Registered Email ID
+
+Test Case ID: TC_LOGIN_002
+
+Test Case Name: Login using registered email ID
+
+Precondition:
+
+User account exists with registered email
+
+User is on the Login page
+
+Test Data:
+
+Email ID: Registered email address
+
+Password: Valid password
+
+Steps:
+
+Enter registered Email ID
+
+Enter valid Password
+
+Click on Login button
+
+Expected Result:
+
+User is authenticated successfully
+
+User lands on the Home/Dashboard page
+
+Test Case 3: Password Masking on Login Screen
+
+Test Case ID: TC_LOGIN_003
+
+Test Case Name: Verify password masking during login
+
+Precondition:
+
+User is on the Login page
+
+Test Data:
+
+Password: Any valid password
+
+Steps:
+
+Click on Password field
+
+Enter password
+
+Expected Result:
+
+Password characters are masked (shown as dots/asterisks)
+
+Test Case 4: Login with “Remember Me” Option Enabled
+
+Test Case ID: TC_LOGIN_004
+
+Test Case Name: Login using Remember Me functionality
+
+Precondition:
+
+User is on the Login page
+
+Remember Me option is available
+
+Test Data:
+
+User ID / Email: Valid
+
+Password: Valid
+
+Steps:
+
+Enter valid User ID or Email
+
+Enter valid Password
+
+Select “Remember Me” checkbox
+
+Click on Login button
+
+Expected Result:
+
+User is logged in successfully
+
+User session persists after browser restart
+
+Test Case 5: Logout After Successful Login
+
+Test Case ID: TC_LOGIN_005
+
+Test Case Name: Verify logout functionality
+
+Precondition:
+
+User is logged into the application
+
+Test Data:
+
+N/A
+
+Steps:
+
+Click on Logout option
+
+Expected Result:
+
+User is logged out successfully
+
+User is redirected to the Login page
